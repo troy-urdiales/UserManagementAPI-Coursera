@@ -35,12 +35,3 @@ Ambas ejecuciones compilaron con 0 errores y 0 advertencias. La primera pasó 27
 
 Se comprobaron CRUD con token válido, ausencia y token inválido con 401, validación 400, duplicados 409 y recursos inexistentes 404. Cada respuesta comprobada se correlacionó con una única entrada de auditoría por identificador, método, ruta y estado. Se verificó el formato JSON de los errores. Los datos siguen en memoria y se reinician al detener el servidor.
 
-## Sugerencias simuladas de Microsoft Copilot
-
-Incluyo ejemplos educativos de prompts y posibles sugerencias. No tengo evidencia de uso directo de Microsoft Copilot.
-
-| Prompt simulado | Sugerencia posible |
-|---|---|
-| ¿Cómo auditar solicitudes rechazadas por autenticación? | Colocar auditoría alrededor de errores y autenticación. |
-| ¿Cómo proteger la API con un token local? | Leer un secreto de configuración y comparar sin exponerlo. |
-| ¿Cómo probar errores sin publicar una ruta peligrosa? | Usar un ejecutable de pruebas separado con una excepción controlada. |

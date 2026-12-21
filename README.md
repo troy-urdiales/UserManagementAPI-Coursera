@@ -2,15 +2,14 @@
 
 En este proyecto desarrollé una API REST con ASP.NET Core y .NET 10 para gestionar usuarios de Recursos Humanos y TI en TechHive Solutions. Implementé operaciones CRUD, validación, autenticación y auditoría. Los datos se guardan en memoria y se reinician al detener la aplicación.
 
-## Rúbrica de Coursera
+## Funcionalidades del proyecto
 
-| Criterio | Puntos | Evidencia |
-|---|---:|---|
-| Repositorio público | 5 | Pendiente de publicación y verificación de la URL |
-| CRUD | 5 | Rutas GET, POST, PUT y DELETE en `Program.cs` |
-| Copilot para depuración | 5 | Ejemplos ilustrativos en `Actividad2.md` y `Actividad3.md`. No se verificó uso directo, por lo que este criterio requiere evidencia real del estudiante si el evaluador la exige. |
-| Validación | 5 | Reglas de nombre, correo, departamento y duplicados en `UserStore` |
-| Middleware | 5 | Auditoría, errores y autenticación en `ApiMiddleware.cs` |
+| Funcionalidad | Ubicación |
+|---|---|
+| Repositorio público | [UserManagementAPI-Coursera](https://github.com/troy-urdiales/UserManagementAPI-Coursera) |
+| CRUD | Rutas GET, POST, PUT y DELETE en `Program.cs` |
+| Validación | Reglas de nombre, correo, departamento y duplicados en `UserStore` |
+| Middleware | Auditoría, errores y autenticación en `ApiMiddleware.cs` |
 
 ## Estructura
 
@@ -61,23 +60,15 @@ Todas las rutas de usuarios requieren autenticación. Para POST y PUT selecciona
 
 El nombre es obligatorio y admite hasta 100 caracteres. El correo debe tener formato válido y ser único. El departamento debe ser `Recursos Humanos` o `TI`. Una entrada inválida devuelve 400 y un correo duplicado devuelve 409.
 
-## Microsoft Copilot
-
-Incluyo ejemplos ilustrativos de prompts y posibles sugerencias de Microsoft Copilot en [Actividad2.md](Actividad2.md) y [Actividad3.md](Actividad3.md). No cuento con evidencia de una sesión directa de Copilot.
-
 ## Verificación y alcance
 
 Verifiqué la compilación y ejecuté las pruebas HTTP. La actividad 1 pasó 13 comprobaciones y la actividad 2 pasó 24. Consulto [Actividad2.md](Actividad2.md) para los hallazgos y la medición de GET, y [Actividad3.md](Actividad3.md) para la verificación final.
 
 La API usa un token compartido y almacenamiento en memoria. No incluye base de datos ni permisos por usuario. Los registros iniciales son ejemplos y los cambios se pierden al reiniciar.
 
-## Publicación en GitHub
-
-Para publicar este repositorio local, instala GitHub CLI (`gh`), inicia sesión con `gh auth login` y ejecuta desde esta carpeta
+## Descargar el proyecto
 
 ```powershell
-gh repo create UserManagementAPI-Coursera --public --source . --remote origin --push
-gh repo view --web
+git clone https://github.com/troy-urdiales/UserManagementAPI-Coursera.git
+Set-Location UserManagementAPI-Coursera
 ```
-
-Si el nombre ya existe, elige otro nombre disponible. Comprueba la URL sin iniciar sesión antes de entregarla. La publicación requiere autorización de la cuenta y no se ha verificado desde esta copia local.

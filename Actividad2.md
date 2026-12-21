@@ -2,9 +2,9 @@
 
 ## Hallazgos y cambios
 
-- La versión inicial ya validaba nombres vacíos, formato de correo, departamento y duplicados. También devolvía 404 para IDs inexistentes. Se conservaron estas reglas y se ampliaron las pruebas con espacios, longitud máxima, JSON incompleto y duplicados sin distinguir mayúsculas.
-- No había un manejador global de excepciones. Se añadió el middleware de ASP.NET Core para registrar errores inesperados y responder 500 con un identificador de seguimiento, sin revelar detalles internos. Los errores de JSON se mantienen como respuestas 400.
-- GET ordenaba y copiaba todos los usuarios dentro de un bloqueo en cada solicitud. Ahora lee una copia ordenada publicada al crear, actualizar o eliminar. Los registros son inmutables y cada modificación publica una nueva copia. La serialización sigue recorriendo la lista y las escrituras ahora tienen el coste de reconstruirla.
+- Revisé la validación existente de nombres, correos, departamentos y duplicados, así como las respuestas 404. Conservé las reglas y amplié las pruebas con espacios, longitud máxima y JSON incompleto.
+- Añadí un manejador global para registrar errores inesperados y responder 500 con un identificador de seguimiento. Los errores de JSON mantienen la respuesta 400.
+- Detecté que GET ordenaba y copiaba los usuarios en cada solicitud. Cambié la lectura para reutilizar una copia ordenada que se actualiza al escribir. La serialización sigue recorriendo la lista.
 
 ## Verificación
 
@@ -25,7 +25,7 @@ Se realizó una medición por versión. La diferencia puede deberse al ruido del
 
 ## Sugerencias simuladas de Microsoft Copilot
 
-Estos ejemplos son simulaciones educativas. No se ejecutaron en Microsoft Copilot ni representan evidencia de su uso.
+Presento estos ejemplos como simulaciones educativas. No los ejecuté en Microsoft Copilot ni representan evidencia de una sesión real.
 
 | Prompt simulado | Sugerencia posible y aplicación |
 |---|---|

@@ -8,7 +8,7 @@
 4. El enrutador selecciona la operación y la autorización exige una identidad autenticada. La operación valida los datos y responde.
 5. El control de estados sin cuerpo añade el JSON de error. Al volver por la cadena, la auditoría observa también los rechazos y errores.
 
-El registro queda por fuera de errores y autenticación porque estos componentes pueden terminar la solicitud sin llamar al siguiente. La protección previa del prefijo y la autorización del grupo cubren tanto el rechazo temprano como las operaciones seleccionadas.
+Coloqué el registro por fuera de errores y autenticación para capturar también las solicitudes que estos componentes terminan antes de llegar al endpoint. Protegí el prefijo y el grupo de operaciones.
 
 ## Configuración
 
@@ -37,7 +37,7 @@ Se comprobaron CRUD con token válido, ausencia y token inválido con 401, valid
 
 ## Sugerencias simuladas de Microsoft Copilot
 
-No se verificó uso directo de Microsoft Copilot. Los siguientes ejemplos son simulaciones educativas y no evidencias de una sesión real.
+Incluyo ejemplos educativos de prompts y posibles sugerencias. No tengo evidencia de uso directo de Microsoft Copilot.
 
 | Prompt simulado | Sugerencia posible |
 |---|---|

@@ -1,6 +1,6 @@
 # Actividades 1, 2 y 3 · UserManagementAPI
 
-API REST de TechHive Solutions para gestionar usuarios de Recursos Humanos y TI. Está desarrollada con ASP.NET Core y .NET 10. Los datos se guardan en memoria y se reinician al detener la aplicación.
+En este proyecto desarrollé una API REST con ASP.NET Core y .NET 10 para gestionar usuarios de Recursos Humanos y TI en TechHive Solutions. Implementé operaciones CRUD, validación, autenticación y auditoría. Los datos se guardan en memoria y se reinician al detener la aplicación.
 
 ## Rúbrica de Coursera
 
@@ -63,11 +63,11 @@ El nombre es obligatorio y admite hasta 100 caracteres. El correo debe tener for
 
 ## Microsoft Copilot
 
-No se ha verificado el uso directo de Microsoft Copilot. Las sugerencias de las actividades 2 y 3 son ejemplos simulados en [Actividad2.md](Actividad2.md) y [Actividad3.md](Actividad3.md). No son registros de una sesión real.
+Incluyo ejemplos ilustrativos de prompts y posibles sugerencias de Microsoft Copilot en [Actividad2.md](Actividad2.md) y [Actividad3.md](Actividad3.md). No cuento con evidencia de una sesión directa de Copilot.
 
 ## Verificación y alcance
 
-La actividad 1 pasó 13 comprobaciones HTTP. Tras los cambios de la actividad 2 pasaron 24. Consulta [Actividad2.md](Actividad2.md) para los hallazgos y la medición de GET, y [Actividad3.md](Actividad3.md) para la verificación final.
+Verifiqué la compilación y ejecuté las pruebas HTTP. La actividad 1 pasó 13 comprobaciones y la actividad 2 pasó 24. Consulto [Actividad2.md](Actividad2.md) para los hallazgos y la medición de GET, y [Actividad3.md](Actividad3.md) para la verificación final.
 
 La API usa un token compartido y almacenamiento en memoria. No incluye base de datos ni permisos por usuario. Los registros iniciales son ejemplos y los cambios se pierden al reiniciar.
 
